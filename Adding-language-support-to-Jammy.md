@@ -18,4 +18,6 @@ As you can see, three methods are defined :
 
 ## Extension point
 
+Associated OSGi extension point, consists in providing a valid ILanguageManager implementation, and a language name.
+
 # Process based addon
