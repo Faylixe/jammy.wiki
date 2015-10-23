@@ -8,6 +8,11 @@ A language manager provides required features for supporting a language in Jammy
 
 ![ILanguageManager](https://github.com/Faylixe/review.classdesign.jammy/blob/master/documentation/ilanguagemanager.png?raw=true)
 
+As you can see, three methods are defined :
+
+* A method that is in charge of creating a valid IProject instance, this project is specific to a given round.
+* A method that is in charge of creating a valid IFile instance, this file will correspond to the solver source file, user should work on.
+* A method for creating an ISolverRunner object.
 
 ## ISolverRunner
 
