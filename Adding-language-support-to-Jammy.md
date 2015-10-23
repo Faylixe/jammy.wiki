@@ -1,6 +1,13 @@
 # Addon API
 
+Jammy provides an API for extending supported language. Such extension should be implemented in a dedicated Eclipse plugin which will contribute to the API extension point.
+
 ## ILanguageManager
+
+A language manager provides required features for supporting a language in Jammy.
+
+![ILanguageManager](https://github.com/Faylixe/review.classdesign.jammy/blob/master/documentation/ilanguagemanager.png?raw=true)
+
 
 ## ISolverRunner
 
