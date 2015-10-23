@@ -10,8 +10,8 @@ A language manager provides required features for supporting a language in Jammy
 
 As you can see, three methods are defined :
 
-* A method that is in charge of creating a valid IProject instance, this project is specific to a given round.
-* A method that is in charge of creating a valid IFile instance, this file will correspond to the solver source file, user should work on.
+* A method that is in charge of creating a valid [IProject](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2FIProject.html) instance, this project is specific to a given round.
+* A method that is in charge of creating a valid [IFile](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcore%2Fresources%2FIFile.html) instance, this file will correspond to the solver source file, user should work on.
 * A method for creating an ISolverRunner object.
 
 ## ISolverRunner
