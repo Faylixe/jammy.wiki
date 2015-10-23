@@ -1,6 +1,10 @@
 # Addon API
 
-Jammy provides an API for extending supported language. Such extension should be implemented in a dedicated Eclipse plugin which will contribute to the API extension point.
+Jammy provides an API for extending supported language. Such extension should be implemented in a dedicated Eclipse plugin which will contribute to the API extension point. Here is the associated workflow for a problem solving execution :
+
+* Creating a project
+* Creating a solver file
+* Creating an object that is in charge of executing the solver file with provided input
 
 ## ILanguageManager
 
