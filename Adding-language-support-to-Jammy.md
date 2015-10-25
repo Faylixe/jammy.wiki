@@ -29,3 +29,10 @@ As you can see, three methods are defined :
 Associated OSGi extension point, consists in providing a valid ILanguageManager implementation, and a language name.
 
 # Process based addon
+
+Adding a language to Jammy can be done in two ways :
+
+* Integrating any Eclipse API
+* Implementing a simple process based language execution
+
+For example, Python language could be integrated through PyDev plugin, or by simply running Python binary through command line.
