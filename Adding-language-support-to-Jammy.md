@@ -20,7 +20,7 @@ As you can see, three methods are defined :
 
 ## ISolverRunner
 
-ISolverRunner interface is used in order to manage solver execution, it consists in a method that starts the solver file, for a given input. And a boolean method that indicates if the execution is terminated or not.
+[ISolverRunner](http://faylixe.github.io/review.classdesign.jammy/javadoc/review/classdesign/jammy/addons/ISolverRunner.html) interface is used in order to manage solver execution, it consists in a method that starts the solver file, for a given input. And a boolean method that indicates if the execution is terminated or not.
 
 ![ISolverRunner](https://github.com/Faylixe/review.classdesign.jammy/blob/master/documentation/isolverrunner.png?raw=true)
 
