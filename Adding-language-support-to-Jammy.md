@@ -22,6 +22,8 @@ As you can see, three methods are defined :
 
 ISolverRunner interface is used in order to manage solver execution, it consists in a method that starts the solver file, for a given input. And a boolean method that indicates if the execution is terminated or not.
 
+![ISolverRunner](https://github.com/Faylixe/review.classdesign.jammy/blob/master/documentation/isolverrunner.png?raw=true)
+
 ## Extension point
 
 Associated OSGi extension point, consists in providing a valid ILanguageManager implementation, and a language name.
